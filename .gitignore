@@ -20,6 +20,9 @@ frontend-demo/dist/
 Thumbs.db
 desktop.ini
 
+# Office temp locks
+~$*
+
 # Logs
 *.log
 npm-debug.log*
