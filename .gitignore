@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+frontend-demo/node_modules/
+
+# Build
+dist/
+frontend-demo/dist/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vite cache
+frontend-demo/node_modules/.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
